@@ -64,72 +64,72 @@ async function crearCanchasYHorarios() {
     {
       nombre: 'Cancha El Golazo',
       descripcion: 'Cancha sintética de fútbol 5',
-      precioHora: 80000,
+      precioHora: 35,
     },
     {
       nombre: 'Cancha La Bombonera',
       descripcion: 'Cancha sintética de fútbol 7',
-      precioHora: 100000,
+      precioHora: 80,
     },
     {
       nombre: 'Cancha Los Cracks',
       descripcion: 'Cancha sintética de fútbol 5 con iluminación nocturna',
-      precioHora: 85000,
+      precioHora: 45,
     },
     {
       nombre: 'Cancha La Cantera',
       descripcion: 'Cancha sintética de fútbol 7 con graderías',
-      precioHora: 110000,
+      precioHora: 100,
     },
     {
       nombre: 'Cancha El Parque',
       descripcion: 'Cancha de fútbol 5 al aire libre',
-      precioHora: 70000,
+      precioHora: 35,
     },
     {
       nombre: 'Cancha San José',
       descripcion: 'Cancha techada de fútbol 5',
-      precioHora: 95000,
+      precioHora: 60,
     },
     {
       nombre: 'Cancha Villa Olímpica',
       descripcion: 'Cancha múltiple para fútbol y baloncesto',
-      precioHora: 120000,
+      precioHora: 100,
     },
     {
       nombre: 'Cancha La Esperanza',
       descripcion: 'Cancha sintética de fútbol 7',
-      precioHora: 90000,
+      precioHora: 80,
     },
     {
       nombre: 'Cancha Los Pinos',
       descripcion: 'Cancha de fútbol 5 rodeada de áreas verdes',
-      precioHora: 75000,
+      precioHora: 40,
     },
     {
       nombre: 'Cancha El Roble',
       descripcion: 'Cancha sintética de fútbol 8 con vestuarios',
-      precioHora: 140000,
+      precioHora: 100,
     },
     {
       nombre: 'Cancha Las Palmas',
       descripcion: 'Cancha de fútbol 7 con iluminación LED',
-      precioHora: 100000,
+      precioHora: 80,
     },
     {
       nombre: 'Cancha Central',
       descripcion: 'Cancha techada de fútbol 7 para torneos',
-      precioHora: 150000,
+      precioHora: 100,
     },
     {
       nombre: 'Cancha El Mirador',
       descripcion: 'Cancha sintética de fútbol 5 con vista panorámica',
-      precioHora: 80000,
+      precioHora: 50,
     },
     {
       nombre: 'Cancha La Unión',
       descripcion: 'Cancha de fútbol 8 con césped natural',
-      precioHora: 130000,
+      precioHora: 90,
     },
   ];
 

@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  /* Identidad verde cancha: #4CAD70 */
+  --color-brand-50: #f1faf4;
+  --color-brand-100: #ddf5e6;
+  --color-brand-200: #bce9cd;
+  --color-brand-300: #92d8ae;
+  --color-brand-400: #68c48e;
+  --color-brand-500: #4cad70;
+  --color-brand-600: #3a8f5a;
+  --color-brand-700: #267144;
+  --color-brand-800: #165731;
+  --color-brand-900: #104023;
+  --color-brand-950: #092614;
+}
+
+@theme inline {
+  --font-sans:
+    "Segoe UI", "Helvetica Neue", Arial, ui-sans-serif, system-ui,
+    sans-serif;
+  --font-display:
+    "Bahnschrift", "Segoe UI Variable Display", "Segoe UI", ui-sans-serif,
+    system-ui, sans-serif;
+}
+
+:root {
+  --fondo: #f7faf7;
+  --texto: #12251a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: #bce9cd;
+  color: #104023;
+}
+
+@layer components {
+  .contenedor {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primario {
+    @apply bg-brand-500 text-white;
+  }
+
+  .btn-secundario {
+    @apply border border-brand-200 bg-white text-brand-800;
+  }
+
+  .btn-suave {
+    @apply bg-brand-50 text-brand-800;
+  }
+
+  .btn-peligro {
+    @apply bg-rose-600 text-white;
+  }
+
+  .btn-blanco {
+    @apply bg-white text-brand-800;
+  }
+
+  .btn-sm {
+    @apply px-3.5 py-2 text-xs;
+  }
+
+  .tarjeta {
+    @apply border border-brand-100/80 bg-white;
+  }
+
+  .campo {
+    @apply mt-1.5 w-full border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 disabled:cursor-not-allowed disabled:bg-slate-100;
+  }
+
+  .etiqueta {
+    @apply text-sm font-medium text-slate-700;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-1 text-xs font-semibold;
+  }
+
+  .enlace {
+    @apply font-semibold text-brand-700 transition hover:text-brand-900;
+  }
+
+  .titulo-pagina {
+    @apply text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl;
+  }
+
+  .subtitulo-pagina {
+    @apply mt-2 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base;
+  }
+
+  .etiqueta-seccion {
+    @apply text-xs font-bold uppercase tracking-[0.18em] text-brand-700;
+  }
+
+  .separador {
+    @apply border-t border-brand-100;
+  }
+}

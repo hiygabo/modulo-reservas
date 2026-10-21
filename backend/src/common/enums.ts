@@ -1,0 +1,18 @@
+export enum Rol {
+  CLIENTE = 'CLIENTE',
+  EMPLEADO = 'EMPLEADO',
+}
+
+export enum EstadoReserva {
+  PENDIENTE_PAGO = 'PENDIENTE_PAGO',
+  PENDIENTE = 'PENDIENTE',
+  ACEPTADO = 'ACEPTADO',
+  RECHAZADO = 'RECHAZADO',
+  CANCELADO = 'CANCELADO',
+}
+
+export enum EstadoPago {
+  PENDIENTE = 'PENDIENTE',
+  APROBADO = 'APROBADO',
+  RECHAZADO = 'RECHAZADO',
+}

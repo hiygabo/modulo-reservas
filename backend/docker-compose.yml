@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: reservas-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USERNAME:-reservas}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-reservas}
+      POSTGRES_DB: ${DB_DATABASE:-reservas}
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - reservas_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${DB_USERNAME:-reservas} -d ${DB_DATABASE:-reservas}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  reservas_pgdata:

@@ -5,3 +5,7 @@ uploads/*
 coverage/
 *.log
 .DS_Store
+
+# env files (keep the template versioned)
+.env*
+!.env.example

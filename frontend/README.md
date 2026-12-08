@@ -2,6 +2,8 @@
 
 Interfaz web para el módulo de reservas de canchas deportivas. Consume la API NestJS/PostgreSQL ubicada en la carpeta padre.
 
+> La guía completa de instalación y ejecución está en el README principal de la raíz: [`../README.md`](../README.md).
+
 ## Funcionalidades
 
 - Registro e inicio de sesión con roles `CLIENTE` y `EMPLEADO`.
@@ -23,19 +25,23 @@ Interfaz web para el módulo de reservas de canchas deportivas. Consume la API N
 
 ### 1. Backend
 
-Desde `D:\GABO\moduloreservas`:
+Desde `D:\modulo-reservas\backend`:
 
 ```bash
+npm install
+copy .env.example .env
 npm run db:start
 npm run db:setup
 npm run start:dev
 ```
 
+Antes de iniciar la base de datos, configura `backend\.env` como se explica en el README principal.
+
 El backend queda en `http://localhost:3000` y Swagger en `http://localhost:3000/api/docs`.
 
 ### 2. Frontend
 
-Desde `D:\GABO\moduloreservas\frontend`:
+Desde `D:\modulo-reservas\frontend`:
 
 ```bash
 npm install
